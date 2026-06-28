@@ -221,31 +221,31 @@ The color system comes from the logo and should support product UI, presentation
 
 | Preview | Token | Usage | Hex |
 |:---|:---|:---|---:|
-| <span title="Ocean Blue" style="display:inline-block;width:1.5em;height:1.5em;background:#0067E6;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Ocean Blue | Primary logo ocean, links, active states | `#0067E6` |
-| <span title="Deep Ocean" style="display:inline-block;width:1.5em;height:1.5em;background:#0049B8;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Deep Ocean | Depth, shadows, headers | `#0049B8` |
-| <span title="Land Green" style="display:inline-block;width:1.5em;height:1.5em;background:#78C91E;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Land Green | Growth, modules, positive states | `#78C91E` |
-| <span title="Deep Land" style="display:inline-block;width:1.5em;height:1.5em;background:#4E9D1A;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Deep Land | Terrain depth, success emphasis | `#4E9D1A` |
-| <span title="Ice White" style="display:inline-block;width:1.5em;height:1.5em;background:#F6FAFF;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Ice White | Polar cap, clean space, cards | `#F6FAFF` |
+| ![Ocean Blue](./assets/swatches/ocean-blue.png) | Ocean Blue | Primary logo ocean, links, active states | `#0067E6` |
+| ![Deep Ocean](./assets/swatches/deep-ocean.png) | Deep Ocean | Depth, shadows, headers | `#0049B8` |
+| ![Land Green](./assets/swatches/land-green.png) | Land Green | Growth, modules, positive states | `#78C91E` |
+| ![Deep Land](./assets/swatches/deep-land.png) | Deep Land | Terrain depth, success emphasis | `#4E9D1A` |
+| ![Ice White](./assets/swatches/ice-white.png) | Ice White | Polar cap, clean space, cards | `#F6FAFF` |
 
 ### Secondary map colors
 
 | Preview | Token | Usage | Hex |
 |:---|:---|:---|---:|
-| <span title="Shallow Water" style="display:inline-block;width:1.5em;height:1.5em;background:#19BCEB;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Shallow Water | Ocean depth variation, highlights | `#19BCEB` |
-| <span title="Terrain Yellow" style="display:inline-block;width:1.5em;height:1.5em;background:#FFD331;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Terrain Yellow | Deserts, opportunity, capital readiness | `#FFD331` |
-| <span title="Terrain Orange" style="display:inline-block;width:1.5em;height:1.5em;background:#F36A1D;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Terrain Orange | Heat, risk, urgency, execution zones | `#F36A1D` |
-| <span title="High Mountain White" style="display:inline-block;width:1.5em;height:1.5em;background:#FFFFFF;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | High Mountain White | Mountains, ice, review checkpoints | `#FFFFFF` |
-| <span title="Grid Shadow" style="display:inline-block;width:1.5em;height:1.5em;background:#063C93;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Grid Shadow | Voxel depth, subtle dividers | `#063C93` |
+| ![Shallow Water](./assets/swatches/shallow-water.png) | Shallow Water | Ocean depth variation, highlights | `#19BCEB` |
+| ![Terrain Yellow](./assets/swatches/terrain-yellow.png) | Terrain Yellow | Deserts, opportunity, capital readiness | `#FFD331` |
+| ![Terrain Orange](./assets/swatches/terrain-orange.png) | Terrain Orange | Heat, risk, urgency, execution zones | `#F36A1D` |
+| ![High Mountain White](./assets/swatches/high-mountain-white.png) | High Mountain White | Mountains, ice, review checkpoints | `#FFFFFF` |
+| ![Grid Shadow](./assets/swatches/grid-shadow.png) | Grid Shadow | Voxel depth, subtle dividers | `#063C93` |
 
 ### Functional mapping
 
 | Preview | Meaning | Color | Hex |
 |:---|:---|:---|---:|
-| <span title="Runtime" style="display:inline-block;width:1.5em;height:1.5em;background:#0067E6;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Runtime, infrastructure, execution | Ocean Blue | `#0067E6` |
-| <span title="Modules" style="display:inline-block;width:1.5em;height:1.5em;background:#78C91E;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Reviewed modules, growth, validation | Land Green | `#78C91E` |
-| <span title="Capital" style="display:inline-block;width:1.5em;height:1.5em;background:#FFD331;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Capital, opportunity, pricing, runway | Terrain Yellow | `#FFD331` |
-| <span title="Risk" style="display:inline-block;width:1.5em;height:1.5em;background:#F36A1D;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Risk, legal caution, blockers | Terrain Orange | `#F36A1D` |
-| <span title="Verification" style="display:inline-block;width:1.5em;height:1.5em;background:#FFFFFF;border-radius:4px;border:1px solid rgba(0,0,0,.12);vertical-align:middle"></span> | Verification, expert review, trust | Ice White | `#FFFFFF` |
+| ![Runtime](./assets/swatches/ocean-blue.png) | Runtime, infrastructure, execution | Ocean Blue | `#0067E6` |
+| ![Modules](./assets/swatches/land-green.png) | Reviewed modules, growth, validation | Land Green | `#78C91E` |
+| ![Capital](./assets/swatches/terrain-yellow.png) | Capital, opportunity, pricing, runway | Terrain Yellow | `#FFD331` |
+| ![Risk](./assets/swatches/terrain-orange.png) | Risk, legal caution, blockers | Terrain Orange | `#F36A1D` |
+| ![Verification](./assets/swatches/high-mountain-white.png) | Verification, expert review, trust | Ice White | `#FFFFFF` |
 
 ## 14. Backgrounds
 
