@@ -1,10 +1,8 @@
 # Meta Qube Brand Book
 
-![Meta Qube logo](./assets/meta-qube-logo.png)
-
-Version: 0.1  
-Status: draft brand system  
-Source context: Meta Qube Manifest, https://github.com/meta-qube/manifest
+| **Version:** 0.1 | Last updated: 2026 Jun 28 |
+|:---|:---|
+| <img src="./assets/meta-qube-logo.png" width="180" alt="Meta Qube logo"> | **Status:** draft brand system**<br>**Slogan:** Compile ideas. Run operations.<br>**Website:** [meta-qube.com](https://meta-qube.com)<br>**Source context:** [Meta Qube Manifest](https://github.com/meta-qube/manifest) |
 
 ## 1. Brand essence
 
@@ -100,7 +98,7 @@ Do not add borders, frames, orbit lines, clouds, particles, random artifacts, fl
 
 File: `assets/meta-qube-logo.png`
 
-![Meta Qube primary logo](./assets/meta-qube-logo.png)
+<img src="./assets/meta-qube-logo.png" width="240" alt="Meta Qube primary logo">
 
 Use this version on:
 
